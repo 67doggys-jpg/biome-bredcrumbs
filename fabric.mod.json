@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "biome_breadcrumbs",
+  "version": "${version}",
+  "name": "Biome Breadcrumbs",
+  "description": "A lightweight client-friendly server notification when you discover a new biome.",
+  "authors": ["Project creator"],
+  "contact": {
+    "sources": ""
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.starter.biomebreadcrumbs.BiomeBreadcrumbs"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
